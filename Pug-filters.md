@@ -1,5 +1,5 @@
 ## Insert SVG
-Include svg element from src/images/svg/.
+Insert inline svg element from src/images/svg/.
 
 ### Functions
 > :svg(file="file_name")
